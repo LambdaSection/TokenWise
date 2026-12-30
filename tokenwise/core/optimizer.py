@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-from tokenwise.core.cost import CostEngine, CostEstimate
+from tokenwise.core.cost import CostEngine
 from tokenwise.pricing.models import list_models
 
 

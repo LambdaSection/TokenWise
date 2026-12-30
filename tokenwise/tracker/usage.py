@@ -2,7 +2,7 @@
 
 import json
 from dataclasses import dataclass, field
-from datetime import datetime, date
+from datetime import datetime
 from pathlib import Path
 
 

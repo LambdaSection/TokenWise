@@ -1,9 +1,6 @@
 """Tests for cost estimation engine."""
 
-import pytest
-
 from tokenwise.core.cost import CostEngine
-from tokenwise.pricing.models import get_pricing
 
 
 class TestCostEngine:

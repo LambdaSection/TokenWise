@@ -1,10 +1,14 @@
 ﻿# Scorecard
 
-Date: 2026-03-06
+Date: 2026-12-30
 Project: TokenWise
-Current validation stage: L0
+Current validation stage: L1 (cas OpenQuant terminé) — scores à réévaluer après L2
 Scale: 1 to 5
 Weighted points formula: `weight * score / 5`
+
+> Note : les scores numériques ci-dessous datent de la baseline L0
+> (2026-03-06) et n'ont pas été réévalués après la preuve L1 OpenQuant
+> (2026-12-20). Ne pas les utiliser comme preuve de willingness-to-pay.
 
 ## Fixed axes
 
@@ -30,4 +34,3 @@ Weighted points formula: `weight * score / 5`
 
 - Do not move to marketing or code if any of these axes is still `1/5`: regulatory friction, integration load, or platform dependency.
 - Do not claim willingness to pay from desk research alone.
-

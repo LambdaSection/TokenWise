@@ -22,3 +22,16 @@ Thumbs.db
 # kuro-guard R76 (auto)
 acquisition_tracker.md
 decision-memo.md
+
+# Internal ops / private notes (never publish)
+content/
+docs/AGENTS_MAP.md
+scripts/agents_map.ps1
+scripts/fetch-drafts.ps1
+
+# Local kuro-rules sync artifacts
+.agents/
+.cursor/
+.cursor-plugin/
+CLAUDE.md
+GEMINI.md

@@ -9,8 +9,7 @@ from rich.table import Table
 from tokenwise.core.cost import CostEngine
 from tokenwise.core.optimizer import Optimizer
 from tokenwise.core.tokenizer import count_tokens
-from tokenwise.pricing.models import list_models, get_pricing
-from tokenwise.tracker.usage import UsageTracker
+from tokenwise.pricing.models import PRICING_LAST_UPDATED, list_models, get_pricing
 
 console = Console()
 
@@ -55,7 +54,7 @@ def cmd_compare(args: argparse.Namespace) -> None:
 def cmd_models(args: argparse.Namespace) -> None:
     """List available models."""
     models = list_models(provider=args.provider)
-    table = Table(title=f"Available Models ({len(models)})")
+    table = Table(title=f"Available Models ({len(models)}) — prices as of {PRICING_LAST_UPDATED}")
     table.add_column("Model", style="cyan")
     table.add_column("Provider", style="magenta")
     table.add_column("Input $/1M", justify="right", style="green")

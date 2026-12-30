@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-from tokenwise.pricing.models import ModelPricing, get_pricing
+from tokenwise.pricing.models import get_pricing
 
 
 @dataclass

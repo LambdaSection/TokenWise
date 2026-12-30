@@ -80,8 +80,16 @@ print(tracker.cost_by_model())
 | Anthropic | claude-sonnet-4, claude-opus-4, claude-3-5-sonnet, claude-3-5-haiku |
 | Google | gemini-2.5-pro, gemini-2.5-flash, gemini-2.0-flash |
 | Mistral | mistral-large-2, mistral-small-3, codestral |
-| Groq | llama-3.3-70b, mixtral-8x7b |
-| DeepSeek | deepseek-chat, deepseek-reasoner |
+| Groq | openai/gpt-oss-120b, llama-3.3-70b, mixtral-8x7b |
+| DeepSeek | deepseek-flash (V4.1 Flash), deepseek-v4-pro, deepseek-v4.1-flash, deepseek-v4-flash |
+| Cloudflare | @cf/openai/gpt-oss-120b |
+| Cohere | command-a-03-2025 |
+| OpenRouter | nvidia/nemotron-3-ultra-550b:free, openrouter/nemotron-3-ultra:free |
+| OpenCode | deepseek-v4.1-flash-free |
+| Ollama | ollama-local, qwen3:8b |
+
+Prices are local, dated and sourced per model — see
+[docs/PRICING.md](docs/PRICING.md) (last updated **2026-12-30**).
 
 ## Development
 
@@ -97,6 +105,15 @@ Run tests:
 ```bash
 pytest
 ```
+
+## Documentation
+
+- [Fiche produit TokenWise v1](docs/PRODUCT_V1.md) — problème, cible, périmètre v1, cas d'étude OpenQuant, roadmap.
+- [Pricing DB](docs/PRICING.md) — ce que contient la base de prix, sources datées et procédure de mise à jour.
+- [Tableau progressif des liens](docs/PROGRESSIVE_TABLE.md) — **archive figée** (règle R130 supprimée le 2026-12-28).
+- [Glossaire](docs/GLOSSARY.md) — définitions simples : cache, hash, SHA-1, embedding, numpy, bucket, pricing DB.
+- [Cas d'étude OpenQuant](research/openquant-baseline-2026-12-20.md) — routing free-first et correction du cache sémantique.
+- [Audit local zéro appel API](research/audit-local-2026-12-20.md).
 
 ## License
 

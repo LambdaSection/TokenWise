@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#455A64"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#C62828"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="900" fill="#FAFAF7"/>
+
+  <text x="60" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#1B1B1B">Budget LLM — où va l'argent</text>
+  <text x="60" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#546E7A">Routing free-first : gratuit d'abord, payant en dernier</text>
+
+  <!-- Bloc 1 -->
+  <rect x="60" y="190" width="400" height="300" rx="18" fill="#E8F5E9" stroke="#2E7D32" stroke-width="4"/>
+  <text x="260" y="275" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#1B5E20">0 $ / mois</text>
+  <text x="260" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#1B5E20">Gratuit (actuel)</text>
+  <text x="260" y="385" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#2E7D32">Groq · Cloudflare · OpenRouter</text>
+  <text x="260" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#2E7D32">Ollama local</text>
+
+  <!-- Flèche 1 -->
+  <line x1="472" y1="340" x2="568" y2="340" stroke="#455A64" stroke-width="5" marker-end="url(#arrow)"/>
+  <text x="520" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#37474F">1. gratuit</text>
+  <text x="520" y="316" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#37474F">d'abord</text>
+
+  <!-- Bloc 2 -->
+  <rect x="580" y="190" width="400" height="300" rx="18" fill="#E3F2FD" stroke="#1565C0" stroke-width="4"/>
+  <text x="780" y="275" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#0D47A1">2 $ / mois</text>
+  <text x="780" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#0D47A1">DeepSeek prépayé</text>
+  <text x="780" y="372" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#1565C0">(plan C)</text>
+  <text x="780" y="420" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1565C0">plafond dur, sans auto-top-up</text>
+
+  <!-- Flèche 2 -->
+  <line x1="992" y1="340" x2="1088" y2="340" stroke="#455A64" stroke-width="5" marker-end="url(#arrow)"/>
+  <text x="1040" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#37474F">2. payant</text>
+  <text x="1040" y="316" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#37474F">en dernier</text>
+
+  <!-- Bloc 3 -->
+  <rect x="1100" y="190" width="440" height="300" rx="18" fill="#FFF3E0" stroke="#EF6C00" stroke-width="4"/>
+  <text x="1320" y="275" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#E65100">10 $ / mois</text>
+  <text x="1320" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#E65100">OpenCode Go (option)</text>
+  <text x="1320" y="385" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#EF6C00">abonnement · limites 5 h / hebdo / mois</text>
+  <text x="1320" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#EF6C00">« Use balance » désactivé → 0 dépassement</text>
+
+  <!-- Alerte rouge -->
+  <line x1="1320" y1="495" x2="1320" y2="585" stroke="#C62828" stroke-width="5" marker-end="url(#arrowRed)"/>
+  <rect x="920" y="600" width="620" height="110" rx="14" fill="#FFEBEE" stroke="#C62828" stroke-width="3"/>
+  <text x="1230" y="645" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#B71C1C">Dépasse le plafond actuel de 2 $/mois</text>
+  <text x="1230" y="683" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#C62828">→ décision requise (garder 2 $ ou passer à 10–12 $)</text>
+
+  <!-- Pied de page -->
+  <text x="60" y="810" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#1B1B1B">Plafond actuel : 2 $/mois</text>
+  <text x="60" y="848" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#607D8B">Chaque palier est un choix explicite, jamais un automatique.</text>
+  <text x="1540" y="848" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#90A4AE">Sources : docs OpenCode Go · décision TokenWise</text>
+</svg>
