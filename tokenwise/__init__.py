@@ -3,7 +3,7 @@
 Estimate, track, and optimize your LLM spending across providers.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.0"  # x-release-please-version
 
 from tokenwise.core.cost import CostEngine
 from tokenwise.core.optimizer import Optimizer

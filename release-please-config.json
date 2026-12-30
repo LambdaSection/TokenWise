@@ -13,7 +13,7 @@
       "include-component-in-tag": false,
       "include-v-in-tag": true,
       "extra-files": [
-        { "type": "generic", "path": ""tokenwise/__init__.py"", "glob": false }
+        { "type": "generic", "path": "tokenwise/__init__.py", "glob": false }
       ]
     }
   }
